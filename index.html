@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinhador de Tênis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        
+        <div id="start-screen" class="screen active">
+            <header>
+                <h1>Adivinhador de Tênis</h1>
+                <p class="subtitle">Pense em um dos tênis abaixo. Eu vou tentar adivinhar!</p>
+            </header>
+            <div id="image-grid-container">
+                </div>
+            <button id="start-button">Começar a Adivinhar</button>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <h2 id="question-text">Texto da pergunta aqui...</h2>
+            <div class="buttons-container">
+                <button class="game-button yes" data-answer="yes">Sim</button>
+                <button class="game-button no" data-answer="no">Não</button>
+            </div>
+            <button id="reset-button-game" class="reset-button">Reiniciar</button>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h2 id="result-title">Estou pensando em...</h2>
+            <img id="guess-image" src="" alt="Tênis Adivinhado">
+            <h3 id="guess-name">Nome do Tênis</h3>
+            <p id="guess-description">Descrição do Tênis</p>
+            <p class="confirmation-text">É este o seu tênis?</p>
+            <div class="buttons-container">
+                <button id="correct-guess-button" class="game-button yes">Acertei!</button>
+                <button id="wrong-guess-button" class="game-button no">Errou!</button>
+            </div>
+        </div>
+
+        <div id="end-screen" class="screen">
+            <h2 id="end-message">Mensagem final!</h2>
+            <button id="play-again-button" class="reset-button">Jogar Novamente</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
